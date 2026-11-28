@@ -16,6 +16,12 @@ import { RevealFromBtm } from "../components/RevealFromBtm";
 
 const projects = [
   {
+    name: "Carly",
+    description: "[WIP] Track car service and maintenance records, with reminders when it's time for a service.",
+    github: "https://github.com/nnxiwu/carly",
+    technologies: ["Expo", "Express.js", "Supabase"],
+  },
+  {
     name: "DineIn",
     image: dinein,
     description: "[WIP] Organise your kitchen.",
@@ -38,14 +44,14 @@ const projects = [
     image: trilogy,
     description: "A website for a small tutoring startup",
     technologies: ["React.js", "Firebase"],
-    github: "https://github.com/nancywu45/trilogy-tutoring",
+    github: "https://github.com/nnxiwu/trilogy-tutoring",
   },
   {
     name: "TradeEz",
     image: tradeez,
     description: "A platform to connect everyday people with tradies for everyday needs",
     technologies: ["React.js", "Firebase"],
-    github: "https://github.com/nancywu45/TradeEz",
+    github: "https://github.com/nnxiwu/TradeEz",
   },
   {
     name: "Musicale",
